@@ -2,7 +2,7 @@
 
 **Médias** : carrousel de 3 photos au format 4:5, dans cet ordre : `remise-cheque-4x5.jpg`, `discours-4x5.jpg`, `laureat-portrait-4x5.jpg` (option : `photo-groupe.jpg`). Ou une vidéo : `portrait-laureat.mp4` (49 s) ; `remise-prix-discours.mp4` (3 min) pour le second post.
 
-**Identifications** : tapez @ puis le nom et choisissez la page proposée : Ruban Rose (association), Seintinelles, Unicancer, Institut Curie, Europa Donna, Ordre national des chirurgiens-dentistes, et les profils du Dr Richard Dahan, du Pr Muriel Dahan, d'Aurélie Foucher, du Pr Jean-Yves Blay et du Dr Alain Durand s'ils sont sur LinkedIn.
+**Identifications** : tapez @ puis le nom et choisissez la page proposée : Ruban Rose (association), Seintinelles, Patients en Réseau, Corasso, Unicancer, Institut Curie, Europa Donna, Ordre national des chirurgiens-dentistes, et les profils du Dr Richard Dahan, du Pr Muriel Dahan, d'Aurélie Foucher, du Pr Jean-Yves Blay et du Dr Alain Durand s'ils sont sur LinkedIn.
 
 ---
 
@@ -20,7 +20,7 @@ Pourquoi c'est important :
 Notre objectif : un examen bucco-dentaire systématique dès l'annonce, pour toutes les patientes.
 
 En 30 mois, avec l'Institut des Cancers des Femmes :
-1️⃣ le vécu de plus de 1 000 patientes, avec @Seintinelles
+1️⃣ le vécu de plus de 1 000 patientes, avec @Seintinelles, @Patients en Réseau et @Corasso
 2️⃣ une étude médico-économique sur les données du SNDS
 3️⃣ un référentiel national, construit avec des experts et des patientes
 
