@@ -353,3 +353,5 @@ blockquote { margin: 0 0 1em; }
 .btn-stack { display: flex; flex-direction: column; gap: 10px; }
 .card-img-top { object-position: center 30%; }
 @media (min-width: 1000px) { .media-grid-3 { grid-template-columns: repeat(3, 1fr); } }
+.announce-img { width: 120px; height: 80px; object-fit: cover; border-radius: 6px; flex: none; }
+@media (max-width: 560px) { .announce-img { width: 100%; height: 160px; } }
