@@ -10,7 +10,7 @@
 
 🎗️ Le Ruban du Sourire est lauréat du Prix Ruban Rose Qualité de vie 2026.
 
-Le 1er décembre, lors de la 23e remise des prix @Ruban Rose, le Dr Richard Dahan, président de la Société française de dentisterie en cancérologie, a reçu le Prix Qualité de vie, doté de 150 000 €.
+Le 1er décembre, à l'Hôtel de Lassay, à l'Assemblée nationale, lors de la 23e remise des prix @Ruban Rose, le Dr Richard Dahan, président de la Société française de dentisterie en cancérologie, a reçu le Prix Qualité de vie, doté de 150 000 €.
 
 Pourquoi c'est important :
 • 14 à 35 % des patientes atteintes d'un cancer du sein développent des complications bucco-dentaires
@@ -36,7 +36,7 @@ Merci à l'association Ruban Rose et à son jury, à nos parrains le Pr Jean-Yve
 
 ## Second post (dans 2 à 3 jours, avec la vidéo du discours)
 
-« Un examen bucco-dentaire dès l'annonce, c'est simple, et cela peut tout changer pour les patientes. »
+« Derrière chaque sourire préservé, il y a une femme dont nous contribuons à protéger la dignité. »
 
 Retour en vidéo sur la remise du Prix Ruban Rose Qualité de vie 2026 au Dr Richard Dahan, président de la SFDC, pour le projet « Le Ruban du Sourire ».
 
@@ -44,4 +44,3 @@ Chirurgiens-dentistes, oncologues, professionnels de santé : rejoignez la SFDC 
 
 #CancerDuSein #SantéBuccoDentaire #Oncologie
 
-(Ne publier la phrase entre guillemets qu'une fois la citation validée par le Dr Dahan, ou la remplacer par une phrase extraite de son discours.)
