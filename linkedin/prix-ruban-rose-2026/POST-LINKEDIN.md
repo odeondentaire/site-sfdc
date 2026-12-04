@@ -19,12 +19,12 @@ Pourquoi c'est important :
 
 Notre objectif : un examen bucco-dentaire systématique dès l'annonce, pour toutes les patientes.
 
-En 30 mois, avec Unicancer et l'Institut des Cancers des Femmes de l'Institut Curie :
-1️⃣ le vécu de plus de 1 000 patientes, avec @Seintinelles, @Patients en Réseau et @Corasso
-2️⃣ une étude médico-économique sur les données du SNDS
-3️⃣ un référentiel national, construit avec des experts et des patientes
+En 30 mois, avec @Unicancer et l'Institut des Cancers des Femmes de l'@Institut Curie :
+1️⃣ écouter au moins 1 000 patientes, avec @Seintinelles, @Patients en Réseau et @Corasso
+2️⃣ mesurer le recours aux soins bucco-dentaires grâce aux données du SNDS
+3️⃣ recommander : un référentiel national, construit avec des experts et des patientes, en lien avec l'INCa, la HAS et l'AFSOS
 
-Merci à l'association Ruban Rose et à son jury, à nos parrains le Pr Jean-Yves Blay (@Unicancer) et le Dr Alain Durand (@Ordre national des chirurgiens-dentistes), à Aurélie Foucher, cheffe de projet, et à tout le comité scientifique.
+Merci à l'association Ruban Rose et à son jury, à nos parrains le Pr Jean-Yves Blay (Unicancer) et le Dr Alain Durand (@Ordre national des chirurgiens-dentistes), à Aurélie Foucher, cheffe de projet, et à tout le comité scientifique.
 
 « Prendre soin de la bouche, c'est prendre soin du patient dans sa globalité. »
 
