@@ -19,7 +19,7 @@ Pourquoi c'est important :
 
 Notre objectif : un examen bucco-dentaire systématique dès l'annonce, pour toutes les patientes.
 
-En 30 mois, avec l'Institut des Cancers des Femmes :
+En 30 mois, avec Unicancer et l'Institut des Cancers des Femmes de l'Institut Curie :
 1️⃣ le vécu de plus de 1 000 patientes, avec @Seintinelles, @Patients en Réseau et @Corasso
 2️⃣ une étude médico-économique sur les données du SNDS
 3️⃣ un référentiel national, construit avec des experts et des patientes
